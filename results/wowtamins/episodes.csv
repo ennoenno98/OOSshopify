@@ -1,7 +1,7 @@
 sku,start,end,days,lost_units,lost_revenue,main_category,product_title
 SKU-WT-WKPz,2026-05-01,2026-05-21,21,219.02,6388.34,Demand gap,Kids Probio Sticks
 SKU-WT-WO3,2026-09-11,2026-10-19,39,311.42,6100.89,Demand gap,Omega-3 Gummies
-SKU-WT-WO3,2026-10-28,2026-11-09,13,81.53,1525.88,Demand gap,Omega-3 Gummies
+SKU-WT-WO3,2026-10-28,2026-12-03,37,213.15,3874.63,Demand gap,Omega-3 Gummies
 SKU-WT-WEGZ,2026-08-01,2026-08-04,4,117.29,1372.85,Demand gap,Iron Gummies
 SKU-WT-WKC,2025-12-25,2025-12-26,2,40.01,1093.38,Demand gap,Kids Complete Gummies
 SKU-WT-WO3,2026-10-21,2026-10-26,6,46.55,890.45,Demand gap,Omega-3 Gummies
