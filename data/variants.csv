@@ -1,5 +1,4 @@
 sku,product_title,variant_title,current_price,status
-,L-Lysin Capsules,240 Capsules,0.00,DRAFT
 2R-49NC-R697,MSM Powder,1 kg / Pouch,14.90,ACTIVE
 Active_Lifestyle_Set_3,All Day Athlete Set,Default Title,64.53,ACTIVE
 Agility_Set_3,Loosen Up Set,Default Title,57.33,ACTIVE
@@ -26,19 +25,21 @@ Regeneration_Set_3,Reboot Set,Default Title,51.93,ACTIVE
 Sunkissed-set,Sunkissed Set,Default Title,62.73,ACTIVE
 TU-QNYD-JRRX,Tribulus Terrestris Extract Capsules,120 Capsules,18.90,ACTIVE
 VI-ZU99-SZ0B,L-Tryptophan Capsules,120 Capsules,17.90,ACTIVE
-VV-ALO-06,MSM Powder,1 kg / Container,17.90,ACTIVE
+VV-ALO-06,MSM Powder,1 kg / Container,18.90,ACTIVE
 VV-VITA-02,Milk Thistle Extract Capsules,120 Capsules,17.90,ACTIVE
 VV-VITA-101,Rhodiola Rosea Extract Capsules,120 Capsules,25.90,ACTIVE
 VV-VITA-102,Ginkgo Biloba Extract Capsules,180 Capsules,19.90,ACTIVE
 VV-VITA-104,Echinacea Purpurea Extract Capsules,120 Capsules,15.90,ACTIVE
 VV-VITA-105,Panax Ginseng Extract Capsules,120 Capsules,17.90,ACTIVE
 VV-VITA-106,Black Garlic Extract Capsules,120 Capsules,22.90,ACTIVE
+VV-VITA-106-kopie,Black Garlic Extract Capsules (Kopie),120 Capsules,22.90,DRAFT
 VV-VITA-107,Ceylon Cinnamon Extract Capsules,120 Capsules,18.90,ACTIVE
-VV-VITA-109,Liver Active Complex Capsules,90 Capsules,18.90,ACTIVE
+VV-VITA-109,Liver Active Complex Capsules,120 Capsules,18.90,ACTIVE
+VV-VITA-109-copy,Liver Active Complex Capsules (Kopie),90 Capsules,18.90,DRAFT
 VV-VITA-111,Colon Care Complex Capsules,120 Capsules,19.90,ACTIVE
 VV-VITA-115,Pro Bio Junior Powder Organic,75 g,25.90,ACTIVE
 VV-VITA-116,Natural Iodine Organic Capsules,180 Capsules,17.90,ACTIVE
-VV-VITA-119,Magnesium + Potassium Capsules,180 Capsules,18.90,ACTIVE
+VV-VITA-119,Magnesium + Potassium Capsules,180 Capsules,19.90,ACTIVE
 VV-VITA-121,Female Harmony Complex Capsules,120 Capsules,21.90,ACTIVE
 VV-VITA-122,Immu Pro Complex Capsules,120 Capsules,22.90,ACTIVE
 VV-VITA-124,Natural Vitamin C Organic Capsules,180 Capsules,23.90,ACTIVE
@@ -164,7 +165,7 @@ VV-VITA-360,Caffeine Capsules,120 Capsules,13.90,ACTIVE
 VV-VITA-361,Rapunzel Complex Capsules,120 Capsules,16.90,ACTIVE
 VV-VITA-362,Echinacea Plus Capsules,120 Capsules,19.90,ACTIVE
 VV-VITA-363,Apple Cider Vinegar Complex Capsules,120 Capsules,16.90,ACTIVE
-VV-VITA-364,Astaxanthin Oil Capsules Organic,60 Capsules,21.90,ACTIVE
+VV-VITA-364,Astaxanthin Oil Capsules Organic,60 Capsules,22.90,ACTIVE
 VV-VITA-365,Apple Cider Vinegar Gummies,90 Gummies,14.90,ACTIVE
 VV-VITA-366,Iron Gummies,90 Gummies,14.90,ACTIVE
 VV-VITA-367,Creatine Monohydrate Powder,500 g,17.90,ACTIVE
@@ -193,7 +194,7 @@ VV-VITA-388,Glycine Powder,300 g,10.90,ACTIVE
 VV-VITA-389,Prosta-X Complex Capsules,180 Capsules,23.90,ACTIVE
 VV-VITA-39,D-Mannose Complex Capsules,120 Capsules,22.90,ACTIVE
 VV-VITA-390,L-Citrulline Malate Powder,500 g,19.90,ACTIVE
-VV-VITA-391,Quercetin Complex Capsules,120 Capsules,19.90,ACTIVE
+VV-VITA-391,Quercetin Complex Capsules,120 Capsules,20.90,ACTIVE
 VV-VITA-392,GABA Capsules,90 Capsules,15.90,ACTIVE
 VV-VITA-393,BCAA Powder Mango,450 g,16.72,ACTIVE
 VV-VITA-394,EAA Powder Peach,400 g,20.90,ACTIVE
@@ -211,7 +212,7 @@ VV-VITA-407,Green Supreme Complex Powder,270 g,27.90,ACTIVE
 VV-VITA-408,Gut Routine Powder,300 g,12.45,ACTIVE
 VV-VITA-409,Magnesium Citrate Capsules,180 Capsules,18.90,ACTIVE
 VV-VITA-410,OPC Capsules,240 Capsules,25.90,ACTIVE
-VV-VITA-411,Digestive Enzymes Pro Capsules,120 Capsules,22.90,ACTIVE
+VV-VITA-411,Digestive Enzymes Pro Capsules,120 Capsules,27.90,ACTIVE
 VV-VITA-412,Lactase Tablets,180 Tablets,19.90,ACTIVE
 VV-VITA-413,Q10 Capsules,120 Capsules,27.90,ACTIVE
 VV-VITA-414,Hericium Capsules,180 Capsules,26.90,ACTIVE
@@ -219,14 +220,14 @@ VV-VITA-415,PMS Capsules,120 Capsules,24.90,ACTIVE
 VV-VITA-416,Calcium Capsules,180 Capsules,17.90,ACTIVE
 VV-VITA-417,Omega 3 Gummies,60 Gummies,24.90,ACTIVE
 VV-VITA-418,Folate Tablets,240 Tablets,18.90,ACTIVE
-VV-VITA-419,L-Lysin Capsules,240 Capsules,18.90,DRAFT
+VV-VITA-419,L-Lysin Capsules,240 Capsules,17.90,DRAFT
 VV-VITA-420,Shilajit Complex Capsules,90 Capsules,0.00,DRAFT
 VV-VITA-421,Shilajit Resin,30 g,0.00,DRAFT
-VV-VITA-422,Protein Chocolate Powder,600 g,24.90,ACTIVE
-VV-VITA-423,Protein Vanilla Powder,600 g,24.90,ACTIVE
+VV-VITA-422,Protein Powder Chocolate,600 g,24.90,ACTIVE
+VV-VITA-423,Protein Powder Vanilla,600 g,24.90,ACTIVE
 VV-VITA-424,Vitamin B6 Tablets,365 Tablets,20.90,ACTIVE
 VV-VITA-425,Pre-Workout Powder,350 g,25.90,DRAFT
-VV-VITA-426,Hydration Powder,390 g,26.90,DRAFT
+VV-VITA-426,Hydration Powder,390 g,26.90,ACTIVE
 VV-VITA-427,Creatine Gummies,90 Gummies,18.90,ACTIVE
 VV-VITA-46,Multivitamin Plus Capsules,120 Capsules,19.90,ACTIVE
 VV-VITA-49,Iron Bisglycinate Capsules,120 Capsules,18.90,ACTIVE
@@ -243,8 +244,5 @@ VV-VITA-99,Vitamin D3 + K2 Spray,Default Title,0.00,ARCHIVED
 Vegan_Basics_Set_3,Everyday Vegan Set,Default Title,63.63,ACTIVE
 Vitality_Set_3,Fountain of Youth Set,Default Title,62.73,ACTIVE
 femtastic_set,Femtastic Set,Default Title,58.23,UNLISTED
-kind-T01-V001,test titel vom produkt,100 stück,0.00,DRAFT
-xxxxx-variant-test,xxxx TEST,50 Capsules,22.90,DRAFT
-VV-VITA-106-kopie,Black Garlic Extract Capsules (Kopie),120 Capsules,22.90,DRAFT
 mrc_123456789-0,My product,Default Title,0.00,DRAFT
-VV-VITA-109-copy,Liver Active Complex Capsules (Kopie),90 Capsules,18.90,DRAFT
+xxxxx-variant-test,xxxx TEST,50 Capsules,22.90,DRAFT

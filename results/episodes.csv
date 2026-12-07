@@ -18,6 +18,7 @@ VV-VITA-356,2026-04-18,2026-07-26,100,207.69,3208.92,Physical,Black Maca Plus Ca
 VV-VITA-329,2026-01-30,2026-05-03,94,175.72,3168.36,Physical,Liposomal Vitamin C Capsules
 VV-VITA-364,2026-08-04,2026-09-30,58,216.19,3147.95,Physical,Astaxanthin Oil Capsules Organic
 VV-VITA-224,2026-06-08,2026-07-15,38,183.96,3094.62,Physical,Vegan Essentials Complex Capsules
+VV-VITA-381,2026-10-28,2026-11-19,23,203.21,2988.86,Critically low,Myo-Inositol Powder
 VV-VITA-390,2025-12-19,2026-05-28,161,153.50,2975.40,Physical,L-Citrulline Malate Powder
 VV-VITA-222,2025-11-23,2026-02-15,85,137.46,2932.90,Physical,Black Cumin Seed Oil Capsules Organic
 VV-VITA-88,2025-10-24,2026-02-18,118,125.37,2734.60,Physical,Chlorella & Spirulina Capsules Organic
@@ -34,6 +35,7 @@ VV-VITA-308,2026-04-01,2026-06-02,63,102.08,2186.78,Physical,Digestive Enzymes C
 VV-VITA-127,2026-03-20,2026-06-08,81,109.54,2173.45,Physical,Saffron Extract Capsules
 VV-VITA-341,2026-05-18,2026-07-15,59,151.19,2162.21,Physical,Vitamin B12 Drops
 VV-VITA-224,2025-12-23,2026-02-26,66,113.67,2095.29,Physical,Vegan Essentials Complex Capsules
+VV-VITA-367,2026-10-17,2026-11-20,35,129.47,2093.54,Physical,Creatine Monohydrate Powder
 VV-VITA-102,2026-02-15,2026-05-25,100,115.26,2083.33,Physical,Ginkgo Biloba Extract Capsules
 VV-VITA-364,2026-02-09,2026-03-08,28,103.37,2051.96,Physical,Astaxanthin Oil Capsules Organic
 VV-VITA-186,2026-04-10,2026-07-15,97,99.07,2046.29,Physical,Chlorella Capsules Organic
@@ -55,7 +57,6 @@ VV-VITA-107,2026-03-19,2026-04-27,40,124.02,1737.00,Physical,Ceylon Cinnamon Ext
 VV-VITA-215,2026-07-27,2026-10-22,88,96.46,1696.85,Physical,Horsetail Extract Capsules Organic
 VV-VITA-106,2026-01-16,2026-02-08,24,93.63,1677.60,Physical,Black Garlic Extract Capsules
 VV-VITA-124,2026-04-12,2026-05-17,36,84.67,1652.90,Physical,Natural Vitamin C Organic Capsules
-VV-VITA-381,2026-10-28,2026-11-09,13,111.82,1647.12,Critically low,Myo-Inositol Powder
 VV-VITA-86,2026-05-05,2026-07-15,72,97.81,1643.74,Physical,MSM Capsules
 VV-VITA-301,2026-03-26,2026-05-17,53,100.36,1632.23,Physical,ZMA Capsules: Zinc + Magnesium + Vitamin B6
 VV-VITA-311,2026-06-14,2026-07-18,35,90.49,1547.14,Physical,NAC Capsules
@@ -63,28 +64,32 @@ VV-VITA-262,2026-01-22,2026-05-25,124,104.24,1541.69,Physical,Bilberry & Pine Ba
 VV-VITA-197,2026-07-14,2026-07-26,13,89.80,1527.99,Demand gap,Guggul Extract Capsules
 VV-VITA-183,2025-12-21,2026-02-18,60,61.81,1417.03,Physical,Reflu-X Complex Capsules
 VV-VITA-381,2025-10-27,2026-01-06,72,101.72,1394.85,Physical,Myo-Inositol Powder
-VV-VITA-367,2026-10-17,2026-11-09,24,85.73,1391.46,Physical,Creatine Monohydrate Powder
 VV-VITA-127,2026-02-10,2026-03-18,37,67.98,1383.71,Physical,Saffron Extract Capsules
+VV-VITA-222,2026-11-06,2026-12-06,31,66.56,1342.40,Physical,Black Cumin Seed Oil Capsules Organic
 VV-VITA-256,2025-12-18,2026-01-22,36,65.66,1332.17,Physical,Pumpkin Seed Oil Capsules Organic
 VV-VITA-336,2026-04-18,2026-06-11,55,76.35,1307.32,Physical,Devil's Claw Extract Capsules Organic
 VV-VITA-49,2026-03-07,2026-04-14,39,75.31,1281.94,Physical,Iron Bisglycinate Capsules
 VV-VITA-159,2025-12-22,2026-01-27,37,60.02,1268.35,Physical,EAA Tablets
 VV-VITA-223,2025-11-25,2025-12-08,14,60.40,1225.97,Physical,Omega 3 Oil Capsules
 VV-VITA-311,2026-04-20,2026-05-20,31,71.52,1193.76,Physical,NAC Capsules
+VV-VITA-93,2026-10-17,2026-12-03,48,71.58,1159.74,Physical,Vitamin B12 Spray
 VV-VITA-304,2026-04-09,2026-05-25,47,89.26,1156.17,Physical,Folate Capsules
 VV-VITA-159,2026-06-30,2026-07-18,19,61.66,1141.47,Physical,EAA Tablets
 VV-VITA-146,2026-04-14,2026-06-08,56,74.63,1138.34,Physical,Spirulina Tablets Organic
 VV-VITA-183,2026-04-13,2026-05-12,30,48.41,1116.33,Physical,Reflu-X Complex Capsules
+VV-VITA-411,2026-10-19,2026-11-30,43,54.81,1091.26,Physical,Digestive Enzymes Pro Capsules
 VV-VITA-256,2026-02-09,2026-03-09,29,52.76,1081.70,Physical,Pumpkin Seed Oil Capsules Organic
 VV-VITA-109,2026-07-27,2026-09-24,60,63.72,1070.60,Physical,Liver Active Complex Capsules
 VV-VITA-208,2026-06-25,2026-07-18,24,66.22,1046.01,Physical,Horse Chestnut Capsules Organic
 VV-VITA-230,2026-01-27,2026-02-26,31,51.40,1042.87,Physical,Berberine Plus Capsules
 VV-VITA-317,2026-03-16,2026-05-10,56,57.79,1035.49,Physical,Citrulline Plus Capsules
+VV-VITA-265,2026-09-22,2026-12-06,76,53.57,1029.41,Physical,Ginkgo + Ginseng Extract Capsules
 VV-VITA-206,2026-03-27,2026-05-25,60,64.53,994.08,Physical,Artichoke Extract Capsules Organic
 VV-VITA-102,2025-11-07,2026-01-11,66,63.15,984.44,Physical,Ginkgo Biloba Extract Capsules
 VV-VITA-142,2026-03-04,2026-03-29,26,46.30,978.52,Physical,Prostaid Complex Capsules
 VV-VITA-49,2026-07-06,2026-07-26,21,57.35,952.81,Physical,Iron Bisglycinate Capsules
 VV-VITA-339,2026-05-12,2026-06-14,34,54.14,952.58,Physical,L-Tyrosine Plus Capsules
+VV-VITA-277,2026-10-19,2026-12-03,46,66.79,919.24,Critically low,Vitamin B12 Junior Spray
 VV-VITA-356,2026-10-01,2026-10-30,30,57.86,917.04,Physical,Black Maca Plus Capsules
 VV-VITA-262,2026-07-27,2026-09-30,66,47.77,890.61,Physical,Bilberry & Pine Bark Extracts Capsules Organic
 VV-VITA-366,2026-04-21,2026-06-17,58,65.68,890.16,Physical,Iron Gummies
@@ -93,6 +98,7 @@ VV-VITA-382,2025-12-01,2026-03-03,93,51.57,862.90,Physical,Taurine Powder
 VV-VITA-391,2026-02-13,2026-03-29,45,41.73,845.51,Physical,Quercetin Complex Capsules
 VV-VITA-339,2026-06-26,2026-07-26,31,47.20,837.08,Physical,L-Tyrosine Plus Capsules
 VV-VITA-264,2026-07-27,2026-09-14,50,37.29,826.89,Physical,Mugwort Extract Capsules
+VV-VITA-146,2026-10-27,2026-12-06,41,48.70,819.58,Physical,Spirulina Tablets Organic
 VV-VITA-298,2026-04-13,2026-05-17,35,44.37,815.27,Physical,Black Maca + Tribulus Capsules
 VV-VITA-158,2026-05-16,2026-05-31,16,34.11,812.41,Physical,Glucosamine Complex Capsules
 VV-VITA-237,2026-03-26,2026-04-19,25,49.87,808.18,Physical,Choline Trio Capsules
@@ -108,12 +114,11 @@ VV-VITA-230,2025-10-15,2025-11-04,21,35.24,735.50,Physical,Berberine Plus Capsul
 VV-VITA-237,2026-10-17,2026-10-30,14,43.53,729.18,Physical,Choline Trio Capsules
 VV-VITA-197,2026-05-20,2026-05-24,5,41.20,728.26,Demand gap,Guggul Extract Capsules
 VV-VITA-351,2026-06-04,2026-07-15,42,41.50,723.46,Physical,Cordyceps Sinensis Extract Capsules Organic
+VV-VITA-157,2026-10-20,2026-11-10,22,51.86,720.25,Physical,Hawthorn Extract Capsules Organic
 VV-VITA-349,2026-08-14,2026-09-30,48,44.48,720.03,Physical,Fenugreek Capsules Organic
 VV-VITA-106,2026-01-05,2026-01-11,7,39.34,693.46,Demand gap,Black Garlic Extract Capsules
 VV-VITA-231,2025-10-01,2025-10-16,16,27.49,689.46,Physical,Myo-Inositol Complex Capsules
-VV-VITA-157,2026-10-20,2026-11-09,21,49.33,685.20,Physical,Hawthorn Extract Capsules Organic
 VV-VITA-338,2026-07-27,2026-09-30,66,36.96,681.41,Physical,Turmeric Capsules Organic
-VV-VITA-265,2026-09-22,2026-11-09,49,34.60,667.30,Physical,Ginkgo + Ginseng Extract Capsules
 VV-VITA-174,2026-04-13,2026-05-25,43,39.18,664.52,Physical,Olive Leaf Extract Capsules
 VV-VITA-320,2026-05-29,2026-06-03,6,34.29,659.47,Critically low,Vollagen + Hyaluronic Acid Complex Capsules
 VV-VITA-372,2026-01-16,2026-02-15,31,39.56,656.20,Physical,Vitamin D3 + K2 Depot Tablets
@@ -131,10 +136,10 @@ VV-VITA-46,2026-06-26,2026-07-05,10,37.93,574.79,Physical,Multivitamin Plus Caps
 VV-VITA-250,2026-01-29,2026-03-10,41,32.98,569.01,Physical,Brahmi Tablets Organic
 VV-VITA-93,2025-11-22,2025-12-15,24,40.66,567.51,Physical,Vitamin B12 Spray
 VV-VITA-364,2025-11-07,2025-11-16,10,26.73,557.88,Physical,Astaxanthin Oil Capsules Organic
-VV-VITA-411,2026-10-19,2026-11-09,22,27.33,546.89,Physical,Digestive Enzymes Pro Capsules
 VV-VITA-94,2026-06-26,2026-07-05,10,24.53,546.73,Physical,Pro Bio Capsules Organic
 VV-VITA-151,2026-01-24,2026-02-15,23,25.84,546.46,Physical,Female Balance Complex Capsules
 VV-VITA-57-V,2026-03-26,2026-04-12,18,15.92,538.39,Physical,Hyaluronic Acid Capsules
+VV-VITA-127,2026-11-11,2026-11-20,10,26.56,538.03,Physical,Saffron Extract Capsules
 VV-VITA-313,2026-02-16,2026-03-18,31,30.73,532.10,Physical,Boswellia Extract Capsules
 VV-VITA-355,2026-01-22,2026-02-08,18,23.94,517.55,Physical,L-Glutathione Complex Capsules
 VV-VITA-250,2026-03-29,2026-04-27,30,28.88,514.91,Physical,Brahmi Tablets Organic
@@ -143,7 +148,6 @@ VV-VITA-204,2026-01-15,2026-02-22,39,32.22,497.53,Physical,Devil's Claw Plus Cap
 VV-VITA-199,2026-04-18,2026-05-20,33,26.80,488.15,Physical,St. John's Wort + Passion Flower Capsules Organic
 VV-VITA-256,2025-10-14,2025-11-19,37,22.45,487.62,Physical,Pumpkin Seed Oil Capsules Organic
 VV-VITA-237,2026-10-01,2026-10-15,15,28.02,486.79,Physical,Choline Trio Capsules
-VV-VITA-93,2026-10-17,2026-11-09,24,29.91,484.53,Physical,Vitamin B12 Spray
 VV-VITA-256,2026-07-27,2026-08-24,29,23.61,477.64,Physical,Pumpkin Seed Oil Capsules Organic
 VV-VITA-153,2026-10-24,2026-11-05,13,26.30,476.43,Physical,Ashwagandha Capsules Organic
 TU-QNYD-JRRX,2025-12-24,2025-12-27,4,38.80,475.10,Demand gap,Tribulus Terrestris Extract Capsules
@@ -152,6 +156,7 @@ VV-VITA-119,2026-02-04,2026-03-11,36,27.86,469.79,Physical,Magnesium + Potassium
 VV-VITA-407,2026-04-21,2026-05-06,16,21.82,469.52,Physical,Green Supreme Complex Powder
 VV-VITA-171,2026-08-27,2026-09-30,35,18.99,463.08,Physical,Vision Care Complex Capsules
 VV-VITA-107,2026-07-27,2026-08-13,18,35.23,453.85,Physical,Ceylon Cinnamon Extract Capsules
+VV-VITA-258,2026-11-02,2026-11-26,25,24.13,443.65,Physical,Flaxseed Oil Capsules Organic
 VV-VITA-385,2026-09-09,2026-10-26,48,26.74,436.40,Physical,Evening Primrose Oil Capsules
 VV-VITA-367,2026-10-08,2026-10-15,8,26.83,435.85,Physical,Creatine Monohydrate Powder
 VV-VITA-121,2026-04-14,2026-04-28,15,22.97,427.42,Physical,Female Harmony Complex Capsules
@@ -159,7 +164,6 @@ VV-VITA-313,2026-03-21,2026-04-13,24,24.54,418.64,Physical,Boswellia Extract Cap
 VV-VITA-252,2026-04-01,2026-04-23,23,21.56,418.01,Physical,Shiitake Extract Capsules
 VV-VITA-216,2026-07-27,2026-08-26,31,21.73,417.42,Physical,Kudzu Plus Capsules
 CP-DQMG-RVN9,2026-02-26,2026-03-18,21,21.88,414.53,Physical,Wild Yams + Zinc Capsules
-VV-VITA-277,2026-10-19,2026-11-09,22,29.86,413.65,Critically low,Vitamin B12 Junior Spray
 VV-VITA-382,2026-08-07,2026-09-30,55,24.22,412.41,Physical,Taurine Powder
 VV-VITA-367,2026-08-30,2026-09-30,32,24.46,411.53,Physical,Creatine Monohydrate Powder
 VV-VITA-111,2026-01-17,2026-02-04,19,23.66,409.42,Physical,Colon Care Complex Capsules
@@ -185,13 +189,13 @@ VV-VITA-155,2026-06-23,2026-06-28,6,18.37,318.80,Physical,Reishi Extract Capsule
 VV-VITA-252,2026-03-14,2026-03-29,16,16.55,317.71,Physical,Shiitake Extract Capsules
 VV-VITA-417,2026-06-26,2026-06-30,5,14.22,299.24,Physical,Omega 3 Gummies
 VV-VITA-257,2025-11-22,2025-12-10,19,12.24,292.93,Physical,Lecithin Oil Capsules Organic
+VV-VITA-86,2026-11-01,2026-11-16,16,14.64,292.49,Critically low,MSM Capsules
 VV-VITA-345,2026-02-10,2026-02-25,16,14.47,290.95,Physical,Serenity Complex Capsules
 VV-VITA-371,2026-03-10,2026-03-30,21,22.74,290.08,Physical,Nattokinase Capsules
 CW-KVIN-V39Y,2026-10-20,2026-11-04,16,12.35,289.60,Physical,D-Mannose Powder
 VV-VITA-287,2026-08-29,2026-09-30,33,15.97,287.96,Physical,Natural Silicium Capsules Organic
 TU-QNYD-JRRX,2026-05-20,2026-05-23,4,23.08,284.20,Demand gap,Tribulus Terrestris Extract Capsules
 VV-VITA-93,2026-10-01,2026-10-15,15,17.23,283.60,Physical,Vitamin B12 Spray
-VV-VITA-146,2026-10-27,2026-11-09,14,16.89,283.01,Physical,Spirulina Tablets Organic
 VV-VITA-57-V2,2026-03-30,2026-04-13,15,13.77,282.55,Physical,Hyaluronic Acid Capsules
 VV-VITA-345,2025-10-27,2025-11-17,22,12.67,282.24,Physical,Serenity Complex Capsules
 VV-VITA-287,2025-12-05,2025-12-15,11,15.55,280.08,Physical,Natural Silicium Capsules Organic
@@ -215,6 +219,7 @@ VV-VITA-363,2026-10-01,2026-10-30,30,14.40,217.55,Physical,Apple Cider Vinegar C
 VV-VITA-190,2025-10-27,2025-11-17,22,13.44,216.50,Physical,Papaya Extract Capsules Organic
 VV-VITA-346,2026-02-27,2026-03-18,20,19.00,215.90,Physical,Chromium Plus Capsules
 VV-VITA-338,2026-01-16,2026-01-29,14,11.93,212.48,Physical,Turmeric Capsules Organic
+VV-VITA-329,2026-11-17,2026-11-20,4,11.82,212.00,Critically low,Liposomal Vitamin C Capsules
 VV-VITA-104,2026-10-17,2026-10-30,14,11.01,206.22,Physical,Echinacea Purpurea Extract Capsules
 VV-VITA-385,2026-03-01,2026-03-18,18,13.12,204.13,Physical,Evening Primrose Oil Capsules
 VV-VITA-88,2026-07-27,2026-08-06,11,10.04,193.91,Physical,Chlorella & Spirulina Capsules Organic
@@ -231,7 +236,6 @@ VV-VITA-157,2026-06-06,2026-06-14,9,14.30,170.49,Physical,Hawthorn Extract Capsu
 VV-VITA-258,2026-03-20,2026-03-30,11,10.02,167.19,Physical,Flaxseed Oil Capsules Organic
 VV-VITA-172,2025-11-16,2025-11-17,2,11.05,165.75,Demand gap,Maitake Capsules Organic
 VV-VITA-124,2026-11-03,2026-11-05,3,7.74,165.62,Critically low,Natural Vitamin C Organic Capsules
-VV-VITA-86,2026-11-01,2026-11-09,9,8.20,164.44,Critically low,MSM Capsules
 VV-VITA-127,2026-06-26,2026-06-28,3,8.83,163.13,Physical,Saffron Extract Capsules
 VV-VITA-127,2026-01-05,2026-01-08,4,7.35,160.04,Physical,Saffron Extract Capsules
 VV-VITA-173,2026-06-26,2026-06-28,3,9.79,159.52,Physical,Lion's Mane Capsules Organic
@@ -240,16 +244,15 @@ VV-VITA-407,2026-06-21,2026-06-28,8,18.64,156.13,Critically low,Green Supreme Co
 VV-VITA-336,2026-10-01,2026-10-15,15,8.24,152.45,Physical,Devil's Claw Extract Capsules Organic
 VV-VITA-183,2026-07-27,2026-08-06,11,7.20,152.24,Physical,Reflu-X Complex Capsules
 VV-VITA-107,2026-09-21,2026-09-30,10,11.21,151.96,Physical,Ceylon Cinnamon Extract Capsules
+VV-VITA-405,2026-11-03,2026-11-10,8,10.66,151.65,Physical,Vitamin B12 Tablets
 VV-VITA-391,2026-06-26,2026-06-28,3,8.49,150.73,Physical,Quercetin Complex Capsules
 VV-VITA-171,2026-02-24,2026-03-02,7,5.93,150.28,Physical,Vision Care Complex Capsules
 VV-VITA-102,2026-08-02,2026-08-19,18,8.11,144.49,Physical,Ginkgo Biloba Extract Capsules
-VV-VITA-222,2026-11-06,2026-11-09,4,7.07,143.94,Physical,Black Cumin Seed Oil Capsules Organic
-VV-VITA-258,2026-11-02,2026-11-09,8,7.54,140.71,Physical,Flaxseed Oil Capsules Organic
 VV-VITA-366,2026-06-26,2026-07-05,10,10.92,139.52,Physical,Iron Gummies
 CW-KVIN-V39Y,2026-03-30,2026-04-07,9,7.90,138.76,Physical,D-Mannose Powder
 VV-VITA-336,2026-06-26,2026-07-05,10,7.68,136.01,Physical,Devil's Claw Extract Capsules Organic
-VV-VITA-405,2026-11-03,2026-11-09,7,9.29,132.22,Physical,Vitamin B12 Tablets
 TU-QNYD-JRRX,2025-12-02,2025-12-02,1,10.73,130.57,Demand gap,Tribulus Terrestris Extract Capsules
+VV-VITA-183,2026-11-14,2026-11-20,7,5.72,128.81,Physical,Reflu-X Complex Capsules
 TU-QNYD-JRRX,2026-06-26,2026-06-28,3,9.79,128.34,Physical,Tribulus Terrestris Extract Capsules
 VV-VITA-146,2026-10-20,2026-10-25,6,7.62,127.82,Physical,Spirulina Tablets Organic
 TU-QNYD-JRRX,2025-12-04,2025-12-04,1,10.38,126.33,Demand gap,Tribulus Terrestris Extract Capsules
@@ -259,6 +262,7 @@ VV-VITA-204,2026-06-05,2026-06-14,10,8.26,123.30,Physical,Devil's Claw Plus Caps
 VV-VITA-308,2026-06-26,2026-06-28,3,6.50,122.88,Physical,Digestive Enzymes Complex Capsules
 VV-VITA-352,2026-06-26,2026-06-28,3,6.01,119.49,Physical,Omega 3 + ADEK Oil Capsules
 TU-QNYD-JRRX,2025-12-21,2025-12-21,1,9.67,118.25,Demand gap,Tribulus Terrestris Extract Capsules
+VV-VITA-106,2026-12-02,2026-12-06,5,6.28,115.94,Physical,Black Garlic Extract Capsules
 VV-VITA-49,2026-06-29,2026-07-01,3,7.08,115.76,Suppressed sales (post-OOS),Iron Bisglycinate Capsules
 VV-VITA-102,2026-09-13,2026-09-30,18,6.24,113.92,Physical,Ginkgo Biloba Extract Capsules
 VV-VITA-378,2026-01-30,2026-02-12,14,8.75,111.25,Critically low,Brewer's Yeast Capsules
@@ -266,13 +270,17 @@ VV-VITA-57-V2,2026-09-19,2026-09-30,12,5.00,110.13,Physical,Hyaluronic Acid Caps
 VV-VITA-286,2026-06-26,2026-06-28,3,5.85,109.65,Physical,Saw palmetto + Pygeum africanum Extracts Capsules
 VV-VITA-142,2026-02-26,2026-03-02,5,5.11,107.56,Physical,Prostaid Complex Capsules
 TU-QNYD-JRRX,2026-05-28,2026-05-29,2,8.76,107.21,Demand gap,Tribulus Terrestris Extract Capsules
+VV-VITA-31,2026-11-09,2026-11-16,8,5.43,106.18,Physical,Papaya Enzyme Capsules
 VV-VITA-352,2026-09-09,2026-09-13,5,5.06,105.85,Physical,Omega 3 + ADEK Oil Capsules
+VV-VITA-94,2026-11-12,2026-11-13,2,7.47,105.49,Demand gap,Pro Bio Capsules Organic
 VV-VITA-39,2026-09-26,2026-09-30,5,5.74,104.24,Physical,D-Mannose Complex Capsules
+VV-VITA-252,2026-11-05,2026-11-09,5,5.02,102.82,Physical,Shiitake Extract Capsules
+VV-VITA-172,2026-12-02,2026-12-06,5,6.11,101.88,Physical,Maitake Capsules Organic
 VV-VITA-359,2026-10-08,2026-10-15,8,5.73,100.20,Critically low,Red Yeast Rice Plus Capsules
 VV-VITA-168,2026-06-26,2026-06-28,3,5.26,99.67,Physical,Sun Care Complex Capsules
 VV-VITA-31,2026-07-22,2026-07-26,5,5.71,99.39,Physical,Papaya Enzyme Capsules
 VV-VITA-377,2026-10-11,2026-10-15,5,6.60,97.97,Critically low,Choline Bitartrate Capsules
-VV-VITA-252,2026-11-05,2026-11-09,5,4.77,97.75,Physical,Shiitake Extract Capsules
+VV-VITA-314,2026-11-09,2026-11-12,4,6.14,97.38,Critically low,Glycine Powder
 VV-VITA-122,2026-06-26,2026-06-28,3,5.62,97.25,Physical,Immu Pro Complex Capsules
 VV-VITA-107,2026-02-24,2026-02-25,2,6.23,94.68,Physical,Ceylon Cinnamon Extract Capsules
 VV-VITA-57-V2,2026-10-08,2026-10-15,8,4.31,93.20,Critically low,Hyaluronic Acid Capsules
@@ -319,6 +327,7 @@ VV-VITA-344,2026-07-25,2026-07-26,2,2.30,46.83,Critically low,Ashwagandha KSM-66
 VV-VITA-372,2026-06-26,2026-06-28,3,2.67,44.73,Physical,Vitamin D3 + K2 Depot Tablets
 VV-VITA-94,2026-10-02,2026-10-02,1,3.30,44.35,Demand gap,Pro Bio Capsules Organic
 VV-VITA-94,2026-10-04,2026-10-04,1,3.28,44.25,Demand gap,Pro Bio Capsules Organic
+VV-VITA-374,2026-11-26,2026-11-30,5,2.64,43.33,Physical,Psyllium Husks Organic
 VV-VITA-129,2026-01-15,2026-01-18,4,2.40,43.08,Physical,Ginger Organic Capsules
 VV-VITA-256,2025-11-21,2025-11-23,3,1.89,40.85,Physical,Pumpkin Seed Oil Capsules Organic
 VV-VITA-250,2026-01-16,2026-01-18,3,2.42,40.27,Physical,Brahmi Tablets Organic
@@ -338,7 +347,6 @@ VV-VITA-31,2026-07-16,2026-07-16,1,1.42,24.41,Physical,Papaya Enzyme Capsules
 VV-VITA-237,2026-02-16,2026-02-17,2,1.29,22.16,Physical,Choline Trio Capsules
 VV-VITA-183,2025-12-16,2025-12-18,3,0.99,21.45,Critically low,Reflu-X Complex Capsules
 VV-VITA-387,2026-07-27,2026-07-28,2,3.76,20.15,Physical,Youth Biotics Capsules
-VV-VITA-31,2026-11-09,2026-11-09,1,0.79,15.49,Critically low,Papaya Enzyme Capsules
 VV-VITA-109,2026-07-16,2026-07-16,1,0.94,15.22,Physical,Liver Active Complex Capsules
 VV-VITA-199,2026-05-24,2026-05-25,2,0.79,14.70,Physical,St. John's Wort + Passion Flower Capsules Organic
 VV-VITA-202,2025-12-14,2025-12-15,2,0.66,10.10,Physical,Multivitamin Junior Spray
@@ -348,12 +356,11 @@ VV-VITA-276,2026-03-08,2026-03-09,2,0.34,7.45,Critically low,Venaflux Complex Ca
 VV-VITA-341,2026-03-18,2026-03-18,1,0.07,0.99,Physical,Vitamin B12 Drops
 VV-VITA-223,2026-03-28,2026-03-29,2,0.00,0.00,Critically low,Omega 3 Oil Capsules
 VV-VITA-256,2026-09-15,2026-09-15,1,0.00,0.00,Critically low,Pumpkin Seed Oil Capsules Organic
-VV-VITA-314,2026-09-24,2026-09-29,6,0.00,0.00,Physical,Glycine Powder
-VV-VITA-343,2026-01-25,2026-01-25,1,0.00,0.00,Critically low,Clorophyll Drops
 VV-VITA-155,2026-03-11,2026-03-11,1,0.00,0.00,Physical,Reishi Extract Capsules Organic
-VV-VITA-314,2026-11-09,2026-11-09,1,0.00,0.00,Critically low,Glycine Powder
 VV-VITA-342,2026-03-18,2026-03-18,1,0.00,0.00,Physical,Vitamin D3 + K2 Drops
-VV-VITA-374,2026-03-11,2026-03-11,1,0.00,0.00,Physical,Psyllium Husks Organic
+VV-VITA-343,2026-01-25,2026-01-25,1,0.00,0.00,Critically low,Clorophyll Drops
+VV-VITA-314,2026-09-24,2026-09-29,6,0.00,0.00,Physical,Glycine Powder
 VV-VITA-368,2026-10-08,2026-10-08,1,0.00,0.00,Physical,L-Glutamine Powder
 VV-VITA-364,2026-03-30,2026-03-30,1,0.00,0.00,Physical,Astaxanthin Oil Capsules Organic
 VV-VITA-142,2026-01-29,2026-01-29,1,0.00,0.00,Physical,Prostaid Complex Capsules
+VV-VITA-374,2026-03-11,2026-03-11,1,0.00,0.00,Physical,Psyllium Husks Organic
