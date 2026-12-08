@@ -1,13 +1,14 @@
 sku,start,end,days,lost_units,lost_revenue,main_category,product_title
 SKU-WT-WKPz,2026-05-01,2026-05-21,21,219.02,6388.34,Demand gap,Kids Probio Sticks
 SKU-WT-WO3,2026-09-11,2026-10-19,39,311.42,6100.89,Demand gap,Omega-3 Gummies
-SKU-WT-WO3,2026-10-28,2026-12-03,37,213.15,3874.63,Demand gap,Omega-3 Gummies
+SKU-WT-WO3,2026-10-28,2026-12-07,41,224.72,4049.55,Demand gap,Omega-3 Gummies
 SKU-WT-WEGZ,2026-08-01,2026-08-04,4,117.29,1372.85,Demand gap,Iron Gummies
 SKU-WT-WKC,2025-12-25,2025-12-26,2,40.01,1093.38,Demand gap,Kids Complete Gummies
 SKU-WT-WO3,2026-10-21,2026-10-26,6,46.55,890.45,Demand gap,Omega-3 Gummies
 SKU-WT-WEGZ,2026-10-13,2026-10-14,2,50.79,604.10,Demand gap,Iron Gummies
 SKU-WT-WKMz,2025-12-24,2025-12-26,3,27.57,603.16,Suppressed sales (post-OOS),Kids Multi Gummies
 SKU-WT-WKMz,2025-12-14,2025-12-15,2,20.71,450.78,Demand gap,Kids Multi Gummies
+SKU-WT-WB12,2026-12-03,2026-12-07,5,25.88,383.18,Suppressed sales (post-OOS),Vitamin B12 Spray
 SKU-WT-WEGZ,2026-10-04,2026-10-04,1,30.44,362.63,Demand gap,Iron Gummies
 SKU-WT-WB12,2025-12-23,2025-12-28,6,24.01,358.88,Demand gap,Vitamin B12 Spray
 SKU-WT-WKPz,2026-05-25,2026-05-25,1,11.20,326.40,Demand gap,Kids Probio Sticks

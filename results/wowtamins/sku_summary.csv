@@ -1,15 +1,15 @@
 sku,lost_revenue,lost_units,oos_days,actual_revenue,lam,stock_now,reach_now,category_now,product_title,variant_title
-SKU-WT-WO3,11906.47,624.07,88,25602.31,4.28,,,Demand gap,Omega-3 Gummies,with sugar
-SKU-WT-WKPz,7206.54,247.53,24,91117.74,7.09,,,In stock,Kids Probio Sticks,sugar-free
-SKU-WT-WEGZ,2339.58,198.52,7,178932.85,43.10,,,In stock,Iron Gummies,sugar-free
-SKU-WT-WB12,2119.44,140.42,35,32653.14,6.28,,,In stock,Vitamin B12 Spray,
-SKU-WT-WIG,1510.53,74.11,13,92441.36,16.00,,,In stock,Immun Gummies,
-SKU-WT-WKC,1093.38,40.01,2,296739.91,36.74,,,In stock,Kids Complete Gummies,with sugar
-SKU-WT-WKMz,1053.94,48.28,5,136261.12,18.72,,,In stock,Kids Multi Gummies,sugar-free
+SKU-WT-WO3,12081.39,635.64,92,25602.31,2.14,,,Demand gap,Omega-3 Gummies,with sugar
+SKU-WT-WKPz,7206.54,247.53,24,91566.48,6.92,,,In stock,Kids Probio Sticks,sugar-free
+SKU-WT-WB12,2502.62,166.30,40,32733.73,6.08,,,Suppressed sales (post-OOS),Vitamin B12 Spray,
+SKU-WT-WEGZ,2339.58,198.52,7,180096.02,42.54,,,In stock,Iron Gummies,sugar-free
+SKU-WT-WIG,1510.53,74.11,13,92873.93,15.76,,,In stock,Immun Gummies,
+SKU-WT-WKC,1093.38,40.01,2,298557.38,36.79,,,In stock,Kids Complete Gummies,with sugar
+SKU-WT-WKMz,1053.94,48.28,5,136681.26,18.52,,,In stock,Kids Multi Gummies,sugar-free
 SKU-WT-WKC-BIO360,0.00,0.00,0,1367.05,0.93,,,In stock,Kids Complete (BIO360),with sugar
-SKU-WT-WKCZ,0.00,0.00,0,991934.57,96.03,,,In stock,Kids Complete Gummies,sugar-free
-SKU-WT-WKCZ-BIO360,0.00,0.00,0,5933.22,0.85,,,In stock,Kids Complete (BIO360),sugar-free
-SKU-WT-WMGz,0.00,0.00,0,165711.27,41.44,,,In stock,Magnesium Gummies,sugar-free
-SKU-WT-WO3Z,0.00,0.00,0,490114.50,70.71,,,In stock,Omega-3 Gummies,sugar-free
-SKU-WT-WTCZ,0.00,0.00,0,602447.40,55.23,,,In stock,Teens Complete Gummies,sugar-free
-SKU-WT-WVD,0.00,0.00,0,113756.49,26.69,,,In stock,Vitamin D3 + K2 Gummies,
+SKU-WT-WKCZ,0.00,0.00,0,994846.37,93.00,,,In stock,Kids Complete Gummies,sugar-free
+SKU-WT-WKCZ-BIO360,0.00,0.00,0,5933.22,0.88,,,In stock,Kids Complete (BIO360),sugar-free
+SKU-WT-WMGz,0.00,0.00,0,167004.48,40.71,,,In stock,Magnesium Gummies,sugar-free
+SKU-WT-WO3Z,0.00,0.00,0,492757.63,69.43,,,In stock,Omega-3 Gummies,sugar-free
+SKU-WT-WTCZ,0.00,0.00,0,604921.16,53.99,,,In stock,Teens Complete Gummies,sugar-free
+SKU-WT-WVD,0.00,0.00,0,114475.62,26.42,,,In stock,Vitamin D3 + K2 Gummies,

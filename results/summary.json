@@ -1,21 +1,21 @@
 {
   "period": {
     "start": "2025-09-01",
-    "end": "2026-12-06"
+    "end": "2026-12-07"
   },
   "totals": {
-    "lost_revenue": 306382.9,
-    "lost_units": 17236.9,
-    "actual_revenue": 1765879.16,
-    "oos_rate": 0.1463,
-    "wisr": 0.8266,
+    "lost_revenue": 306540.45,
+    "lost_units": 17245.5,
+    "actual_revenue": 1771031.42,
+    "oos_rate": 0.1462,
+    "wisr": 0.827,
     "skus_affected": 134,
-    "episodes": 365
+    "episodes": 366
   },
   "by_category": {
     "Critically low": 12062.65,
     "Demand gap": 8224.89,
-    "Physical": 285630.41,
+    "Physical": 285787.96,
     "Suppressed sales (post-OOS)": 464.95
   }
 }
